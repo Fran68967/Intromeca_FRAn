@@ -1,70 +1,35 @@
-# Clase 10 — Fundición en arena: patito en metal
+# Clase 10 — Acabado e inspección de pieza vaciada
 
-> **Seguridad**
-> - **Respiratorio:** la arena roja de fundición tiene sílice fina y aglutinantes que son tóxicos si se inhalan. Se usó mascarilla o respirador.
-> - **Térmico:** el horno llega a 320 °C y el metal fundido causa quemaduras graves. Se trabajó con traje ignífugo, careta, guantes de carnaza y siempre sobre una mesa metálica.
+En esta práctica revisamos la pieza obtenida tras el desmolde para evaluar su acabado superficial, detectar imperfecciones y ver qué ajustes necesita.
 
----
+## 1. La pieza
 
-## 1. Molde de arena (Petrobond)
+Analizamos la réplica moldeada de forma individual para observar el contorno general, el apoyo y los detalles de la superficie.
 
-### 1.1 Material y modelo maestro
+| Aspecto | Observación |
+|---------|-------------|
+| Estado | Pieza desmoldada para inspección |
+| Brillo y superficie | Variaciones ligeras según el contacto con el molde |
+| Revisión | Detalles superficiales y bordes |
 
-Se usó arena roja tipo *Petrobond*, que lleva aceites y ceras que la hacen compactarse y copiar detalles sin agregar agua. El modelo para el molde fue el patito de yeso.
+Al revisar una pieza vaciada es clave buscar pequeñas burbujas, huecos o marcas de unión. Detectarlos a tiempo ayuda a decidir si basta con limpiar o si hay que mejorar el vaciado.
 
-### 1.2 Compactación y talco
+## 2. Revisión y limpieza
 
-1. **Primera mitad:** en la primera mitad de la caja se compactó la arena alrededor del modelo hasta la línea de partición.
-2. **Talco:** antes de cerrar con la segunda mitad se espolvoreó talco industrial para que las dos capas de arena no se pegaran.
+1. Observar la pieza bajo buena luz desde distintos ángulos.
+2. Identificar rebabas, bordes filosos o pequeñas cavidades superficiales.
+3. Retirar excesos con cuidado sin rayar las zonas principales.
+4. Comprobar cómo asienta y se sostiene la pieza.
+5. Anotar qué se debe mejorar en el molde o en el vaciado siguiente.
 
-![Arena 1](img/metal/arena_1.jpeg)
-![Arena 2](img/metal/arena_2.jpeg)
+## 3. Resultado
 
-### 1.3 Segunda mitad y bebedero
+![Pieza moldeada revisada](img/c10_pieza_revisada.jpg)
 
-1. Se armó y compactó la parte superior de la caja y se abrió con cuidado para sacar el patito, dejando su huella en ambas mitades.
-2. Se hizo el bebedero, un canal vertical por donde entra el metal, y se cerró el molde.
+*Pieza oscura ya desmoldada colocada sobre la mesa de trabajo.*
 
-![Molde](img/metal/molde.jpeg)
-![Molde del pato](img/metal/molde_pato.jpeg)
-
----
-
-## 2. Fusión del estaño
-
-### 2.1 Horno
-
-Se eligió **estaño** por su bajo punto de fusión y buena fluidez.
-
-1. El metal se puso en un crisol dentro de un horno eléctrico de mufla.
-2. El horno se programó a **320 °C**, esperando hasta que el estaño estuviera totalmente líquido.
-
-![Horno](img/metal/horno.jpeg)
-
-### 2.2 Sacar el crisol
-
-Con el traje de protección térmica se abrió el horno y se sacó el crisol con pinzas largas, manteniendo distancia.
-
-![Crisol](img/metal/metal_1.jpeg)
-
----
-
-## 3. Vaciado y acabado
-
-### 3.1 Colada
-
-El molde estaba sobre una mesa metálica, nunca de madera. Se vertió el estaño por el bebedero de forma continua y controlada hasta llenar la cavidad.
-
-![Vaciado](img/metal/vaciado_1.jpeg)
-
-### 3.2 Enfriamiento y limpieza
-
-1. Se dejó enfriar a temperatura ambiente hasta que solidificó.
-2. Se rompió el molde de arena para sacar la pieza, se cortó el bebedero y se limaron las rebabas de la línea de partición.
-
-![Pieza final](img/metal/fin.jpeg)
-
+En la foto se aprecia la forma general de la pieza y algunos reflejos o marcas propias del proceso. Una limpieza fina y un vaciado más uniforme ayudan a lograr un acabado más parejo.
 
 ## Aprendizajes
 
-**[COMPLETAR: diferencias entre el patito de yeso y el de estaño, defectos de la colada y qué cambiarías.]**
+Aprendí que inspeccionar la pieza justo después de desmoldarla permite entender qué pasó dentro del molde. Cuidar los detalles de acabado mejora mucho la presentación del resultado final.
